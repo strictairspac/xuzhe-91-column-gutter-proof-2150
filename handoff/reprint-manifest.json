@@ -1,0 +1,499 @@
+{
+  "schema": "silver-tree-street-reprint-manifest/v1",
+  "batchId": "RV-91-20261208-PM",
+  "generatedAt": "2026-12-08T06:20:00.000Z",
+  "storageKey": "xuzhe-91-column-gutter-proof:workspace:v1",
+  "scenario": "双栏初排档",
+  "parameters": {
+    "signedPrint": {
+      "width": 170,
+      "height": 221,
+      "columns": 2,
+      "gutter": 6,
+      "char": 4,
+      "line": 5,
+      "fragment": 2,
+      "pages": 2
+    },
+    "reproofReview": {
+      "width": 170,
+      "height": 221,
+      "columns": 2,
+      "gutter": 6,
+      "char": 4,
+      "line": 5,
+      "fragment": 3,
+      "pages": 2
+    }
+  },
+  "identificationRule": "改稿单序号按昨日签发凭证（R0）的顺序解释；当前顺序以记录 order 字段排序为准。序号与当前顺序冲突时，以编辑可核对的复合线索认定原块：稳定 ID、名称、分组、稿件类型/占用栏数、字数、备注。位置只作线索之一，不作唯一依据。",
+  "mappings": [
+    {
+      "slip": "第二张两栏合照撤照",
+      "slipPosition": 2,
+      "matchedId": "C-02",
+      "matchedName": "庭院夜读合照",
+      "currentOrder": 2,
+      "action": "withdraw-photo",
+      "clues": [
+        "改稿单序号 2（昨日签发顺序第 2 块）",
+        "描述“两栏合照”：全簿唯一 kind=插图 且 span=2 的块",
+        "名称「庭院夜读合照」、分组「照片与图注」、净图高 31mm、图注 33 字",
+        "当前 order 仍为 2，未受今早移版影响"
+      ],
+      "verification": "唯一两栏插图合照"
+    },
+    {
+      "slip": "第四条访谈缩短",
+      "slipPosition": 4,
+      "matchedId": "C-04",
+      "matchedName": "旧门牌采集短记",
+      "currentOrder": 7,
+      "currentPositionInOrder": "末位",
+      "decoy": {
+        "id": "C-07",
+        "name": "早市手艺人访谈",
+        "order": 4,
+        "note": "今晨原位补入的新访谈，非改稿单所指原块"
+      },
+      "action": "shorten",
+      "lettersBefore": 593,
+      "lettersAfter": 480,
+      "clues": [
+        "改稿单序号 4 按昨日签发顺序对应 C-04「旧门牌采集短记」",
+        "分组「社区访谈」、原字数 593、备注“连续访谈正文，遇到栏底允许续排”——与“访谈/跨页续文”描述吻合",
+        "今早顺序簿已把该块移到末位：当前 order=7（排序最后）",
+        "当前 order=4 的块是今晨新补入的 C-07「早市手艺人访谈」，名称/字数/备注均与改稿单所指原块不同，不得改动"
+      ],
+      "verification": "名称+分组+593字+续排备注复合唯一"
+    },
+    {
+      "slip": "第五条便民照片的图注更正",
+      "slipPosition": 5,
+      "matchedId": "C-05",
+      "matchedName": "便民修补台相片",
+      "currentOrder": 5,
+      "action": "correct-caption",
+      "lettersBefore": 24,
+      "lettersAfter": 20,
+      "correctedCaptionText": "便民修补台开放日，老街居民修伞磨剪，志愿者周师傅摄",
+      "clues": [
+        "改稿单序号 5 对应 C-05「便民修补台相片」",
+        "分组「照片与图注」、kind=插图、单栏、净图高 38mm，与“便民照片”完全对应",
+        "今早移版/补入发生在第 4 位，C-05 的 order 仍为 5，位置未漂移",
+        "原图注 24 字（单栏排 2 行），备注“给图注保留一行姓名”"
+      ],
+      "verification": "名称+分组+便民照片描述唯一"
+    }
+  ],
+  "recordIntegrity": {
+    "baselineIds": [
+      "C-01",
+      "C-02",
+      "C-03",
+      "C-04",
+      "C-05",
+      "C-06"
+    ],
+    "finalIdsInOrder": [
+      {
+        "id": "C-01",
+        "order": 1,
+        "name": "银树街庭院导语",
+        "kind": "正文",
+        "letters": 216,
+        "span": 1
+      },
+      {
+        "id": "C-03",
+        "order": 3,
+        "name": "周末故事角",
+        "kind": "正文",
+        "letters": 37,
+        "span": 1
+      },
+      {
+        "id": "C-07",
+        "order": 4,
+        "name": "早市手艺人访谈",
+        "kind": "正文",
+        "letters": 160,
+        "span": 1
+      },
+      {
+        "id": "C-05",
+        "order": 5,
+        "name": "便民修补台相片",
+        "kind": "插图",
+        "letters": 20,
+        "span": 1
+      },
+      {
+        "id": "C-06",
+        "order": 6,
+        "name": "下月轮值与场地",
+        "kind": "正文",
+        "letters": 361,
+        "span": 1
+      },
+      {
+        "id": "C-04",
+        "order": 7,
+        "name": "旧门牌采集短记",
+        "kind": "正文",
+        "letters": 480,
+        "span": 1
+      }
+    ],
+    "withdrawnIds": [
+      "C-02"
+    ],
+    "preservedOriginalIds": [
+      "C-01",
+      "C-03",
+      "C-04",
+      "C-05",
+      "C-06"
+    ],
+    "newInterview": {
+      "id": "C-07",
+      "name": "早市手艺人访谈",
+      "insertedAtOrder": 4,
+      "countAfterBatch": 1
+    },
+    "note": "撤照仅删除经身份核验的 C-02 一条记录；其他五条原记录全部保留（C-04/C-05 为字段修订，ID 与原记录延续）。"
+  },
+  "reproof": {
+    "runId": "RV91-R1-REVISED-20261208",
+    "headline": "图文均能排入版心",
+    "metrics": [
+      {
+        "label": "续排待处理",
+        "value": "0 块",
+        "detail": "容量不足或单块规格不完整"
+      },
+      {
+        "label": "孤行风险",
+        "value": "0 段",
+        "detail": "跨栏或跨页片段少于要求行数"
+      },
+      {
+        "label": "首页最大占高",
+        "value": "220 / 221 mm",
+        "detail": "从首页各栏取最大值"
+      }
+    ],
+    "engineParity": true,
+    "findings": [
+      {
+        "id": "C-01",
+        "title": "银树街庭院导语",
+        "value": "11 行已排",
+        "tone": "good",
+        "detail": "第 1 页·第 1 栏 11 行"
+      },
+      {
+        "id": "C-03",
+        "title": "周末故事角",
+        "value": "2 行已排",
+        "tone": "good",
+        "detail": "第 1 页·第 1 栏 2 行"
+      },
+      {
+        "id": "C-07",
+        "title": "早市手艺人访谈",
+        "value": "8 行已排",
+        "tone": "good",
+        "detail": "第 1 页·第 1 栏 8 行"
+      },
+      {
+        "id": "C-05",
+        "title": "便民修补台相片",
+        "value": "1 行已排",
+        "tone": "good",
+        "detail": "第 1 页·第 1 栏 1 行"
+      },
+      {
+        "id": "C-06",
+        "title": "下月轮值与场地",
+        "value": "19 行已排",
+        "tone": "good",
+        "detail": "第 1 页·第 1 栏 14 行、第 1 页·第 2 栏 5 行"
+      },
+      {
+        "id": "C-04",
+        "title": "旧门牌采集短记",
+        "value": "24 行已排",
+        "tone": "good",
+        "detail": "第 1 页·第 2 栏 24 行"
+      }
+    ]
+  },
+  "tailGuard": {
+    "requiredTailLines": 3,
+    "allPass": true,
+    "checks": [
+      {
+        "blockId": "C-06",
+        "blockName": "下月轮值与场地",
+        "role": "首片段",
+        "location": "第 1 页·第 1 栏",
+        "lines": 14,
+        "required": 3,
+        "kind": "跨栏续排",
+        "pass": true
+      },
+      {
+        "blockId": "C-06",
+        "blockName": "下月轮值与场地",
+        "role": "末尾段",
+        "location": "第 1 页·第 2 栏",
+        "lines": 5,
+        "required": 3,
+        "kind": "跨栏续排",
+        "pass": true
+      }
+    ]
+  },
+  "pageSelectionRule": "对同一印档几何分别计算昨日签发落点（R0）与改稿后试校落点（R1），按“页内块落点签名”（块ID+页/栏/跨栏/顶高/行数）逐页比对：签名不同的页才列入补印；仅角色切换、演算历史、参数备注等不改变落点的操作不会产生补印页。签名差异可由直接改稿块或其重排传播引起，逐条标注 action。",
+  "reprintPageNumbers": [
+    1,
+    2
+  ],
+  "directRevisionPageNumbers": [
+    1
+  ],
+  "firstBlockByPage": {
+    "1": {
+      "id": "C-02",
+      "name": "庭院夜读合照",
+      "order": 2,
+      "action": "withdrawn",
+      "position": "原第 1 页",
+      "clue": "改稿单序号 2（昨日签发顺序第 2 块）；描述“两栏合照”：全簿唯一 kind=插图 且 span=2 的块；名称「庭院夜读合照」、分组「照片与图注」、净图高 31mm、图注 33 字；当前 order 仍为 2，未受今早移版影响",
+      "instruction": "第1页承载全部三条改稿的直接落版：先撤 C-02 两栏合照（原第1页第1栏起跨2栏、顶高55mm、占位38mm），再按新顺序重排 C-03/C-07/C-05/C-06/C-04。",
+      "baselinePlacement": {
+        "page": 1,
+        "column": 1,
+        "span": 2,
+        "lines": 1,
+        "top": 55
+      },
+      "revisedPlacement": null
+    },
+    "2": {
+      "id": "C-06",
+      "name": "下月轮值与场地",
+      "order": 6,
+      "action": "reflowed",
+      "position": "原第 2 页",
+      "clue": "C-06「下月轮值与场地」是改稿单未涉及的原记录（ID/名称/字数均未改）；其落点变化完全由撤照、移版与缩短引起的重排传播导致",
+      "instruction": "昨日第2页仅载 C-06「下月轮值与场地」续尾 11 行（第2页第1栏@0）；批次重排后该块改排为 第1页第1栏14行、第1页第2栏5行（尾段 5 行 ≥3），原第2页内容被收回，重新试校第2页无块落点。旧第2页版不得继续付印：若副刊缩为一页则停印第2页；若仍按两页出刊，第2页须重新拼版补版。本页最先要动的块是 C-06。",
+      "baselinePlacement": {
+        "page": 2,
+        "column": 1,
+        "span": 1,
+        "lines": 11,
+        "top": 0
+      },
+      "revisedPlacement": null
+    }
+  },
+  "reprintPages": [
+    {
+      "page": 1,
+      "needsReprint": true,
+      "classification": "direct-revision-and-reflow",
+      "firstBlockToMove": {
+        "id": "C-02",
+        "name": "庭院夜读合照",
+        "order": 2,
+        "action": "withdrawn",
+        "position": "原第 1 页",
+        "clue": "改稿单序号 2（昨日签发顺序第 2 块）；描述“两栏合照”：全簿唯一 kind=插图 且 span=2 的块；名称「庭院夜读合照」、分组「照片与图注」、净图高 31mm、图注 33 字；当前 order 仍为 2，未受今早移版影响",
+        "instruction": "第1页承载全部三条改稿的直接落版：先撤 C-02 两栏合照（原第1页第1栏起跨2栏、顶高55mm、占位38mm），再按新顺序重排 C-03/C-07/C-05/C-06/C-04。",
+        "baselinePlacement": {
+          "page": 1,
+          "column": 1,
+          "span": 2,
+          "lines": 1,
+          "top": 55
+        },
+        "revisedPlacement": null
+      },
+      "affectedBlocks": [
+        {
+          "id": "C-02",
+          "name": "庭院夜读合照",
+          "order": 2,
+          "action": "withdrawn",
+          "clue": "改稿单序号 2（昨日签发顺序第 2 块）；描述“两栏合照”：全簿唯一 kind=插图 且 span=2 的块；名称「庭院夜读合照」、分组「照片与图注」、净图高 31mm、图注 33 字；当前 order 仍为 2，未受今早移版影响",
+          "reason": "撤照：从版样移除 C-02 合照及其图注块（记录本身按删除流程仅删该 ID），不得按当前位置误删其他块。",
+          "baseline": {
+            "page": 1,
+            "column": 1,
+            "span": 2,
+            "lines": 1,
+            "top": 55
+          },
+          "revised": null
+        },
+        {
+          "id": "C-03",
+          "name": "周末故事角",
+          "order": 3,
+          "action": "reflowed",
+          "clue": "C-03「周末故事角」非改稿目标，字段未改；因 C-02 撤照释放顶部跨栏带而上移",
+          "reason": "重排传播：起始顶高 93mm -> 55mm",
+          "baseline": {
+            "page": 1,
+            "column": 1,
+            "span": 1,
+            "lines": 2,
+            "top": 93
+          },
+          "revised": {
+            "page": 1,
+            "column": 1,
+            "span": 1,
+            "lines": 2,
+            "top": 55
+          }
+        },
+        {
+          "id": "C-07",
+          "name": "早市手艺人访谈",
+          "order": 4,
+          "action": "inserted",
+          "clue": "今晨顺序簿在原第4位补入的新访谈（稳定 ID C-07），是改稿单第4条的位置诱饵，不是被缩短的原块",
+          "reason": "今晨补入块，按幂等规则保留唯一记录",
+          "baseline": null,
+          "revised": {
+            "page": 1,
+            "column": 1,
+            "span": 1,
+            "lines": 8,
+            "top": 65
+          }
+        },
+        {
+          "id": "C-05",
+          "name": "便民修补台相片",
+          "order": 5,
+          "action": "caption-corrected",
+          "clue": "改稿单序号 5 对应 C-05「便民修补台相片」；分组「照片与图注」、kind=插图、单栏、净图高 38mm，与“便民照片”完全对应；今早移版/补入发生在第 4 位，C-05 的 order 仍为 5，位置未漂移；原图注 24 字（单栏排 2 行），备注“给图注保留一行姓名”",
+          "reason": "把 C-05 图注字数更正为 20（单栏一行），备注记录更正后的图注文本；图高与照片记录不动。",
+          "baseline": {
+            "page": 1,
+            "column": 2,
+            "span": 1,
+            "lines": 2,
+            "top": 128
+          },
+          "revised": {
+            "page": 1,
+            "column": 1,
+            "span": 1,
+            "lines": 1,
+            "top": 105
+          }
+        },
+        {
+          "id": "C-06",
+          "name": "下月轮值与场地",
+          "order": 6,
+          "action": "reflowed",
+          "clue": "C-06「下月轮值与场地」是改稿单未涉及的原记录（ID/名称/字数均未改）；其落点变化完全由撤照、移版与缩短引起的重排传播导致",
+          "reason": "重排传播：原第2页续尾收回第1页，需按新落点重新拼版",
+          "baseline": {
+            "page": 1,
+            "column": 2,
+            "span": 1,
+            "lines": 8,
+            "top": 178
+          },
+          "revised": {
+            "page": 1,
+            "column": 1,
+            "span": 1,
+            "lines": 14,
+            "top": 150
+          }
+        },
+        {
+          "id": "C-04",
+          "name": "旧门牌采集短记",
+          "order": 7,
+          "action": "shortened",
+          "clue": "改稿单序号 4 按昨日签发顺序对应 C-04「旧门牌采集短记」；分组「社区访谈」、原字数 593、备注“连续访谈正文，遇到栏底允许续排”——与“访谈/跨页续文”描述吻合；今早顺序簿已把该块移到末位：当前 order=7（排序最后）；当前 order=4 的块是今晨新补入的 C-07「早市手艺人访谈」，名称/字数/备注均与改稿单所指原块不同，不得改动",
+          "reason": "把 C-04 字数改为 480；保留原记录与备注，追加改稿痕迹；复核其续排尾段不少于 3 行。",
+          "baseline": {
+            "page": 1,
+            "column": 1,
+            "span": 1,
+            "lines": 23,
+            "top": 103
+          },
+          "revised": {
+            "page": 1,
+            "column": 2,
+            "span": 1,
+            "lines": 24,
+            "top": 25
+          }
+        }
+      ],
+      "signatureBefore": "C-01:p1c1s1t0.00l11;C-02:p1c1s2t55.00l1;C-03:p1c1s1t93.00l2;C-04:p1c1s1t103.00l23|p1c2s1t93.00l7;C-05:p1c2s1t128.00l2;C-06:p1c2s1t178.00l8",
+      "signatureAfter": "C-01:p1c1s1t0.00l11;C-03:p1c1s1t55.00l2;C-04:p1c2s1t25.00l24;C-05:p1c1s1t105.00l1;C-06:p1c1s1t150.00l14|p1c2s1t0.00l5;C-07:p1c1s1t65.00l8"
+    },
+    {
+      "page": 2,
+      "needsReprint": true,
+      "classification": "reflow-propagation",
+      "firstBlockToMove": {
+        "id": "C-06",
+        "name": "下月轮值与场地",
+        "order": 6,
+        "action": "reflowed",
+        "position": "原第 2 页",
+        "clue": "C-06「下月轮值与场地」是改稿单未涉及的原记录（ID/名称/字数均未改）；其落点变化完全由撤照、移版与缩短引起的重排传播导致",
+        "instruction": "昨日第2页仅载 C-06「下月轮值与场地」续尾 11 行（第2页第1栏@0）；批次重排后该块改排为 第1页第1栏14行、第1页第2栏5行（尾段 5 行 ≥3），原第2页内容被收回，重新试校第2页无块落点。旧第2页版不得继续付印：若副刊缩为一页则停印第2页；若仍按两页出刊，第2页须重新拼版补版。本页最先要动的块是 C-06。",
+        "baselinePlacement": {
+          "page": 2,
+          "column": 1,
+          "span": 1,
+          "lines": 11,
+          "top": 0
+        },
+        "revisedPlacement": null
+      },
+      "affectedBlocks": [
+        {
+          "id": "C-06",
+          "name": "下月轮值与场地",
+          "order": 6,
+          "action": "reflowed",
+          "clue": "C-06「下月轮值与场地」是改稿单未涉及的原记录（ID/名称/字数均未改）；其落点变化完全由撤照、移版与缩短引起的重排传播导致",
+          "reason": "重排传播：原第2页续尾收回第1页，需按新落点重新拼版",
+          "baseline": {
+            "page": 2,
+            "column": 1,
+            "span": 1,
+            "lines": 11,
+            "top": 0
+          },
+          "revised": null
+        }
+      ],
+      "signatureBefore": "C-06:p2c1s1t0.00l11",
+      "signatureAfter": ""
+    }
+  ],
+  "idempotency": {
+    "batchId": "RV-91-20261208-PM",
+    "entry": "tools/revision/apply-batch.ts -> applyBatch(buildYesterdayState())",
+    "stableNewInterviewId": "C-07",
+    "rerunResult": "PASS：第二次应用后条目数、C-07 数量=1、items 与 runs 完全一致",
+    "artifactDeterministic": "全部时间戳/ID 取自 spec.ts 固定值，重复运行写出的 JSON 字节一致"
+  }
+}

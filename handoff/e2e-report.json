@@ -1,0 +1,234 @@
+{
+  "steps": [
+    {
+      "name": "播种昨日状态：顺序簿 6 条记录",
+      "ok": true,
+      "detail": "rows=6"
+    },
+    {
+      "name": "改稿②落到 C-04：order=7、letters=480",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "今早新访谈已在原位（当前第4位）补入",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "改稿③落到 C-05：图注 letters=20",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "撤照 C-02 并保留其他记录",
+      "ok": true,
+      "detail": "rows=6: 银树街庭院导语 / 周末故事角 / 旧门牌采集短记 / 便民修补台相片 / 下月轮值与场地 / 早市手艺人访谈"
+    },
+    {
+      "name": "重新试校完成（界面已切换到新运行 R1）",
+      "ok": true,
+      "detail": "headline=图文均能排入版心; findings=6"
+    },
+    {
+      "name": "付印交接页出现演算历史",
+      "ok": true,
+      "detail": "runs=2"
+    },
+    {
+      "name": "复核员签发新交接凭证",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "应用导出凭证已下载",
+      "ok": true,
+      "detail": "xuzhe-91-column-gutter-proof-1146b6d8.json"
+    }
+  ],
+  "assertions": [
+    {
+      "name": "昨日基线 6 条",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C-02 已撤",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "其余 5 条原记录 + 新访谈共 6 条",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "记录保留：银树街庭院导语",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "记录保留：周末故事角",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "记录保留：旧门牌采集短记",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "记录保留：便民修补台相片",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "记录保留：下月轮值与场地",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "记录保留：早市手艺人访谈",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "输入记录 6 个复选框且默认全选",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "fragment 输入已改为 3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "应用引擎结论为全部排入",
+      "pass": true,
+      "detail": "图文均能排入版心"
+    },
+    {
+      "name": "6 条 finding（6 个块）",
+      "pass": true,
+      "detail": "count=6"
+    },
+    {
+      "name": "C-04 新落点为第1页第2栏24行",
+      "pass": true,
+      "detail": "旧门牌采集短记\n\n第 1 页·第 2 栏 24 行\n\n24 行已排"
+    },
+    {
+      "name": "C-05 更正后为 1 行",
+      "pass": true,
+      "detail": "便民修补台相片\n\n第 1 页·第 1 栏 1 行\n\n1 行已排"
+    },
+    {
+      "name": "C-07 新访谈为 8 行",
+      "pass": true,
+      "detail": "早市手艺人访谈\n\n第 1 页·第 1 栏 8 行\n\n8 行已排"
+    },
+    {
+      "name": "凭证含 workspace/run/handoff",
+      "pass": {
+        "runId": "1146b6d8-3542-4496-8d73-da39b89288ce",
+        "at": "2026-12-08T03:38:04.809Z",
+        "note": "补印批次 RV-91-20261208-PM（应用内端到端复核）：三条改稿已落正确图文，重新试校无孤行无溢页，尾段≥3行；导出补印页 1、2 与每页最先动块见 reprint-manifest.json。"
+      },
+      "detail": ""
+    },
+    {
+      "name": "凭证 run 结论一致",
+      "pass": true,
+      "detail": "图文均能排入版心"
+    },
+    {
+      "name": "凭证参数 fragment=3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "应用最终 6 条记录",
+      "pass": true,
+      "detail": "n=6"
+    },
+    {
+      "name": "应用内仅 1 条早市手艺人访谈",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "应用内无 C-02 合照",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "应用内 C-04 order=7 letters=480",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "应用内 C-05 letters=20",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "应用内 handoffs=2（昨日+本批）",
+      "pass": true,
+      "detail": "h=2"
+    },
+    {
+      "name": "应用内 runs=2（R0+新R1）",
+      "pass": true,
+      "detail": "r=2"
+    }
+  ],
+  "appRun": {
+    "id": "1146b6d8-3542-4496-8d73-da39b89288ce",
+    "at": "2026-12-08T03:38:04.195Z",
+    "scenario": "双栏初排档",
+    "parameters": {
+      "width": 170,
+      "height": 221,
+      "columns": 2,
+      "gutter": 6,
+      "char": 4,
+      "line": 5,
+      "fragment": 3,
+      "pages": 2
+    },
+    "headline": "图文均能排入版心",
+    "findings": [
+      {
+        "id": "C-01",
+        "detail": "第 1 页·第 1 栏 11 行",
+        "tone": "good"
+      },
+      {
+        "id": "C-03",
+        "detail": "第 1 页·第 1 栏 2 行",
+        "tone": "good"
+      },
+      {
+        "id": "b14df650-9aa6-4c82-b9d2-492919d95410",
+        "detail": "第 1 页·第 1 栏 8 行",
+        "tone": "good"
+      },
+      {
+        "id": "C-05",
+        "detail": "第 1 页·第 1 栏 1 行",
+        "tone": "good"
+      },
+      {
+        "id": "C-06",
+        "detail": "第 1 页·第 1 栏 14 行、第 1 页·第 2 栏 5 行",
+        "tone": "good"
+      },
+      {
+        "id": "C-04",
+        "detail": "第 1 页·第 2 栏 24 行",
+        "tone": "good"
+      }
+    ]
+  },
+  "consoleErrors": []
+}

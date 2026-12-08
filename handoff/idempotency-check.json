@@ -1,0 +1,17 @@
+{
+  "batchId": "RV-91-20261208-PM",
+  "runs": [
+    {
+      "pass": true,
+      "itemCount": 6,
+      "c07Count": 1
+    },
+    {
+      "pass": true,
+      "itemCount": 6,
+      "c07Count": 1,
+      "identicalItems": true
+    }
+  ],
+  "outputSha256": {}
+}
